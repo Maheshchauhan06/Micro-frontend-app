@@ -59,6 +59,7 @@ export default function App() {
   const handleTaskCounts = (type: string) => {
     return todos.filter((t) => t.status.toLowerCase().trim() === type).length;
   };
+  console.log("first");
 
   return (
     <div className="w-screen h-screen p-6 bg-gray-900 text-white flex items-center justify-center">
